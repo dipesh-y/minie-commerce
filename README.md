@@ -1,16 +1,44 @@
-# React + Vite
+# 🛍️ E-Commerce Filtering Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple e-commerce website built with **React** to practice filtering functionality.  
+This project focuses on filtering products by categories, price range, and other options.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Product listing with mock data  
+- Filter products by category  
+- Filter by price range  
+- Search functionality  
+- Responsive design using **CSS** (not Tailwind)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- **React.js**
+- **JavaScript (ES6+)**
+- **CSS3**
+- **HTML5**
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+yaml
+Copy code
+
+---
+
+## ⚡ Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/your-username/ecommerce-filtering.git
+
+# Install dependencies
+npm install
+
+# Run the app
+npm start
+```
+## 👨‍💻 Author
+Developed with ❤️ by [Dipesh Ydv ](https://github.com/dipesh-y)  
+If you like this project, don’t forget to ⭐ the repository!
